@@ -43,4 +43,6 @@
 #grafana/alloy:v1.19.1
 #prom/prometheus:v3.14.0
 #qingpan/rnacos:v0.8.6
-mongodb/mongodb-community-server:9.0-ubi9-slim 
+#mongodb/mongodb-community-server:9.0-ubi9-slim 
+dbgate/dbgate:7.3.2-alpine
+rustfs/rustfs:1.0.3
